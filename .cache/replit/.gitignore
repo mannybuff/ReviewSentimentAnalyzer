@@ -1,0 +1,16 @@
+# Executables and build artifacts
+sentiment_analyzer
+*.o
+*.exe
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE/Editor files
+.vscode/
+.idea/
